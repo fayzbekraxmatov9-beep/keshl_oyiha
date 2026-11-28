@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loyihalarimiz | KESHLOYIHA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header / Navbar -->
+  <header class="navbar scrolled">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">K</span>
+        <span class="logo-text">KESH<span>LOYIHA</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="about.html" class="nav-link">Biz haqimizda</a>
+        <a href="services.html" class="nav-link">Xizmatlar</a>
+        <a href="projects.html" class="nav-link active">Loyihalar</a>
+        <a href="experience.html" class="nav-link">Tajriba</a>
+        <a href="contact.html" class="nav-link">Bog'lanish</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="contact.html" class="btn btn-outline nav-btn">Loyiha boshlash</a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Menyu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Banner -->
+  <section class="page-banner">
+    <div class="container">
+      <span class="section-tag">PORTFOLIO</span>
+      <h1 class="page-title">Barcha Loyihalar</h1>
+      <p class="page-subtitle">Biz amalga oshirgan premium me'morchilik, interyer va shaharsozlik durdonalari bilan tanishing.</p>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="projects section-padding">
+    <div class="container">
+      <div class="projects-header-flex">
+        <div>
+          <span class="section-tag">GALEREYA</span>
+          <h2 class="section-title">Saralangan ishlarimiz</h2>
+        </div>
+        
+        <!-- Filter Tabs -->
+        <div class="project-filters">
+          <button class="filter-btn active" data-filter="all">Barchasi</button>
+          <button class="filter-btn" data-filter="architecture">Arxitektura</button>
+          <button class="filter-btn" data-filter="interior">Interyer</button>
+          <button class="filter-btn" data-filter="commercial">Tijoriy</button>
+        </div>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+        <!-- Project 1 -->
+        <div class="project-card" data-category="commercial">
+          <div class="project-img-box">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80" alt="Anorbank Bosh Ofisi">
+            <div class="project-badge">Toshkent</div>
+          </div>
+          <div class="project-info">
+            <span class="proj-category">Tijoriy / Interyer</span>
+            <h3 class="proj-title">Anorbank Raqamli Bosh Qarorgohi</h3>
+            <p class="proj-desc">Zamonaviy fintex kompaniyasi uchun 8 qavatli innovatsion ofis va kovorking maydoni.</p>
+            <div class="proj-meta">
+              <span><i class="fa-solid fa-ruler-combined"></i> 5,400 m²</span>
+              <span><i class="fa-regular fa-calendar"></i> 2023</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card" data-category="architecture">
+          <div class="project-img-box">
+            <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=800&q=80" alt="Toshkent Biznes Minorasi">
+            <div class="project-badge">Toshkent</div>
+          </div>
+          <div class="project-info">
+            <span class="proj-category">Arxitektura</span>
+            <h3 class="proj-title">Luxe Business Tower</h3>
+            <p class="proj-desc">Energiya tejamkor fasad tizimiga ega ko'p tarmoqli A-klass biznes majmuasi.</p>
+            <div class="proj-meta">
+              <span><i class="fa-solid fa-ruler-combined"></i> 24,000 m²</span>
+              <span><i class="fa-regular fa-calendar"></i> 2024</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card" data-category="commercial">
+          <div class="project-img-box">
+            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80" alt="Samsung Showroom">
+            <div class="project-badge">Samarqand</div>
+          </div>
+          <div class="project-info">
+            <span class="proj-category">Tijoriy</span>
+            <h3 class="proj-title">Flagman Texnologiya Markazi</h3>
+            <p class="proj-desc">Xalqaro brendning texnologik va minimalist estetikasini namoyon etuvchi ko'rgazma zali.</p>
+            <div class="proj-meta">
+              <span><i class="fa-solid fa-ruler-combined"></i> 1,800 m²</span>
+              <span><i class="fa-regular fa-calendar"></i> 2023</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="project-card" data-category="interior">
+          <div class="project-img-box">
+            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80" alt="Villa interyeri">
+            <div class="project-badge">Chorvoq</div>
+          </div>
+          <div class="project-info">
+            <span class="proj-category">Interyer</span>
+            <h3 class="proj-title">Chorvoq Hillside Rezidensiya</h3>
+            <p class="proj-desc">Tabiat bilan uyg'unlashgan, tabiiy tosh va yog'och elementlari qo'llanilgan tog' villasi.</p>
+            <div class="proj-meta">
+              <span><i class="fa-solid fa-ruler-combined"></i> 850 m²</span>
+              <span><i class="fa-regular fa-calendar"></i> 2022</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="project-card" data-category="architecture">
+          <div class="project-img-box">
+            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80" alt="Zamonaviy Kottej">
+            <div class="project-badge">Toshkent vil.</div>
+          </div>
+          <div class="project-info">
+            <span class="proj-category">Arxitektura</span>
+            <h3 class="proj-title">Green Valley Eko-shaharchasi</h3>
+            <p class="proj-desc">30 ta xususiy villadan iborat ekologik toza va xavfsiz shahar tashqarisidagi maskan.</p>
+            <div class="proj-meta">
+              <span><i class="fa-solid fa-ruler-combined"></i> 45,000 m²</span>
+              <span><i class="fa-regular fa-calendar"></i> 2024</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 6 -->
+        <div class="project-card" data-category="interior">
+          <div class="project-img-box">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80" alt="BCG IT Office">
+            <div class="project-badge">Toshkent</div>
+          </div>
+          <div class="project-info">
+            <span class="proj-category">Interyer / Tijoriy</span>
+            <h3 class="proj-title">Global IT Hub Workspaces</h3>
+            <p class="proj-desc">Agile prinsiplariga asoslangan, xodimlar unumdorligini oshiruvchi aqlli ofis loyihasi.</p>
+            <div class="proj-meta">
+              <span><i class="fa-solid fa-ruler-combined"></i> 3,200 m²</span>
+              <span><i class="fa-regular fa-calendar"></i> 2023</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <span class="logo-mark">K</span>
+          <span class="logo-text">KESH<span>LOYIHA</span></span>
+        </a>
+        <p>Mukammal arxitektura va innovatsion muhandislik yechimlari bilan shahar muhitini shakllantiramiz.</p>
+        <div class="footer-socials">
+          <a href="https://t.me/Revit_uzz" target="_blank" class="footer-social-btn" aria-label="Telegram">
+            <i class="fa-brands fa-telegram"></i>
+          </a>
+          <a href="https://www.instagram.com/kesh.loyiha/" target="_blank" class="footer-social-btn" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+
+        </div>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Sahifalar</h4>
+        <ul>
+          <li><a href="about.html">Biz haqimizda</a></li>
+          <li><a href="services.html">Xizmatlar</a></li>
+          <li><a href="projects.html">Loyihalar</a></li>
+          <li><a href="experience.html">Tajriba</a></li>
+          <li><a href="contact.html">Bog'lanish</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Xizmatlar</h4>
+        <ul>
+          <li><a href="services.html">Bino arxitekturasi</a></li>
+          <li><a href="services.html">Interyer dizayn</a></li>
+          <li><a href="services.html">BIM modellashtirish</a></li>
+          <li><a href="services.html">Shaharsozlik</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Manzil</h4>
+        <p class="f-addr">Toshkent sh., Shayxontohur tumani, Labzak ko'chasi, 1-uy</p>
+        <p class="f-phone">+998 (95) 195-09-00</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-flex">
+        <p>&copy; 2026 KESHLOYIHA. Barcha huquqlar himoyalangan.</p>
+        <p>Arxitektura va Muhandislik Studiyasi</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="modal" id="projectModal">
+    <div class="modal-overlay" id="modalOverlay"></div>
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose">&times;</button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
