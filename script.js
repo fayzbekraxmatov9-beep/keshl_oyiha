@@ -109,7 +109,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (modalClose) modalClose.addEventListener('click', closeModal);
   if (modalOverlay) modalOverlay.addEventListener('click', closeModal);
 
-  // 5. Contact Form Submission (Telegram @Revit_uzz ga yuborish)
+  // 5. Contact Form Submission (Telegram @Trendboxx_admin ga yuborish)
   const contactForm = document.getElementById('contactForm');
   const formStatus = document.getElementById('formStatus');
 
@@ -130,8 +130,8 @@ document.addEventListener('DOMContentLoaded', () => {
       // Telegramga yuboriladigan chiroyli xabar matni
       const text = `Assalomu alaykum, KESHLOYIHA saytidan yangi ariza:\n\n👤 Ism: ${name}\n📞 Telefon: ${phone}\n🏢 Xizmat: ${service}\n📝 Izoh: ${message}`;
 
-      // Xabarni Telegram @Revit_uzz ga yo'naltirish
-      const telegramUrl = `https://t.me/Revit_uzz?text=${encodeURIComponent(text)}`;
+      // Xabarni Telegram @Trendboxx_admin ga yo'naltirish
+      const telegramUrl = `https://t.me/Trendboxx_admin?text=${encodeURIComponent(text)}`;
 
       setTimeout(() => {
         submitBtn.innerHTML = `<span>Yuborish</span> <i class="fa-solid fa-paper-plane"></i>`;
@@ -139,7 +139,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         formStatus.innerHTML = `<span style="color: #10b981; font-weight: 600;"><i class="fa-solid fa-circle-check"></i> Ma'lumotlaringiz tayyorlandi! Telegram ochilmoqda...</span>`;
 
-        // Telegramni yangi oynada ochib, xabarni to'g'ridan-to'g'ri @Revit_uzz ga jo'natish
+        // Telegramni yangi oynada ochib, xabarni to'g'ridan-to'g'ri @Trendboxx_admin ga jo'natish
         window.open(telegramUrl, '_blank');
 
         contactForm.reset();
